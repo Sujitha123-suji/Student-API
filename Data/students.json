@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "course": "computer science",
+    "year": "2025"
+  },
+  {
+    "id": 3,
+    "name": "charlie",
+    "course": "Computer Science",
+    "year": "2025"
+  },
+  {
+    "id": 5,
+    "name": "Bob",
+    "course": "ECE",
+    "year": "2024"
+  },
+  {
+    "id": 6,
+    "name": "Ivan",
+    "course": "EEE",
+    "year": "2025"
+  },
+  {
+    "id": 7,
+    "name": "Sasi",
+    "course": "CSE",
+    "year": "2026"
+  },
+  {
+    "id": 8,
+    "name": "Harry",
+    "course": "CSE",
+    "year": "2022"
+  }
+]
